@@ -1,1 +1,1 @@
-The documentation can be found at https://zdebruine.github.io/MMVAE/!
+The documentation can be found at https://zdebruine.github.io/MMVAE/.
